@@ -2,7 +2,7 @@ name: 2-Simple-API-call
 
 on:
   schedule:
-    - cron: '55 11 * * *'
+    - cron: '55 12 * * *'
     #- cron: '59 08 * * *'
   workflow_dispatch:
 
